@@ -8,65 +8,35 @@ VS Code:
 
 
 
-```
-
+```json
 {
-
-&nbsp;	"servers": {
-
-&nbsp;		"mcp-sqlserver-canaldotnet": {
-
-&nbsp;			"type": "stdio",
-
-&nbsp;			"command": "mcpsqlserver",
-
-&nbsp;           "args": \[],
-
-&nbsp;           "env": {
-
-&nbsp;               "CONNECTION\_STRING": "Server=localhost;Database=BaseTestesMcp;User Id=sa;Password=SqlServer2025!;TrustServerCertificate=True;"
-
-&nbsp;           }
-
-&nbsp;       },
-
-&nbsp;		"mcp-fakedata": {
-
-&nbsp;           "type": "stdio",
-
-&nbsp;           "command": "mcpfakedatasqlserver",
-
-&nbsp;           "args": \[],
-
-&nbsp;           "env": {
-
-&nbsp;               "CONNECTION\_STRING": "Server=localhost;Database=BaseTestesMcp;User Id=sa;Password=SqlServer2025!;TrustServerCertificate=True;"
-
-&nbsp;           }
-
-&nbsp;       },
-
-&nbsp;		"mcp-fakedata-produtos": {
-
-&nbsp;           "type": "stdio",
-
-&nbsp;           "command": "C:\\\\DotNet9\\\\mcp-fakedata-produtos\\\\Groffe.MsSql.FakeDataProdutos.McpServer\\\\bin\\\\Debug\\\\net9.0\\\\Groffe.MsSql.FakeDataProdutos.McpServer.exe",
-
-&nbsp;           "args": \[],
-
-&nbsp;           "env": {
-
-&nbsp;               "CONNECTION\_STRING": "Server=localhost;Database=BaseTestesMcp;User Id=sa;Password=SqlServer2025!;TrustServerCertificate=True;"
-
-&nbsp;           }
-
-&nbsp;       }
-
-&nbsp;	},
-
-&nbsp;	"inputs": \[]
-
+	"servers": {
+		"mcp-sqlserver-canaldotnet": {
+			"type": "stdio",
+			"command": "mcpsqlserver",
+            "args": [],
+            "env": {
+                "CONNECTION_STRING": "Server=localhost;Database=BaseTestesMcp;User Id=sa;Password=SqlServer2025!;TrustServerCertificate=True;"
+            }
+        },
+		"mcp-fakedata": {
+            "type": "stdio",
+            "command": "mcpfakedatasqlserver",
+            "args": [],
+            "env": {
+                "CONNECTION_STRING": "Server=localhost;Database=BaseTestesMcp;User Id=sa;Password=SqlServer2025!;TrustServerCertificate=True;"
+            }
+        },
+		"mcp-fakedata-produtos": {
+            "type": "stdio",
+            "command": "C:\\DotNet9\\mcp-fakedata-produtos\\Groffe.MsSql.FakeDataProdutos.McpServer\\bin\\Debug\\net9.0\\Groffe.MsSql.FakeDataProdutos.McpServer.exe",
+            "args": [],
+            "env": {
+                "CONNECTION_STRING": "Server=localhost;Database=BaseTestesMcp;User Id=sa;Password=SqlServer2025!;TrustServerCertificate=True;"
+            }
+        }
+	},
+	"inputs": []
 }
-
 ```
 
